@@ -16,6 +16,7 @@
 
 rootProject.name = 'mantis-connectors'
 
+include 'mantis-connector-iceberg'
 include 'mantis-connector-job'
 include "mantis-connector-kafka"
 include 'mantis-connector-publish'
