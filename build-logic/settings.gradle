@@ -1,0 +1,9 @@
+dependencyResolutionManagement {
+    repositories {
+        gradlePluginPortal()
+        mavenCentral()
+        maven { url 'https://artifacts-oss.netflix.net/maven-oss-releases' }
+    }
+}
+
+rootProject.name = 'mantis-build-logic'

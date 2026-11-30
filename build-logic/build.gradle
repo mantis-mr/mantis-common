@@ -1,0 +1,20 @@
+plugins {
+    id 'groovy-gradle-plugin'
+}
+
+// The Gradle plugins the Mantis builds use (formerly the root buildscript
+// classpath of the monorepo).
+dependencies {
+    implementation 'com.netflix.nebula:gradle-netflixoss-project-plugin:11.6.0'
+    implementation 'com.netflix.nebula:nebula-dependency-recommender:11.+'
+    implementation 'io.mantisrx:mantis-gradle-plugin:1.2.7'
+    implementation 'io.freefair.gradle:lombok-plugin:8.+'
+    implementation 'eu.appsatori:gradle-fatjar-plugin:0.3'
+    implementation 'com.github.johnrengelman:shadow:8.1.1'
+    implementation 'gradle.plugin.org.inferred:gradle-processors:3.3.0'
+    implementation 'com.bmuschko:gradle-docker-plugin:6.7.0'
+    implementation 'com.palantir.gradle.gitversion:gradle-git-version:3.0.0'
+    // The monorepo got the Test `retry {}` extension from the Gradle Enterprise
+    // plugin (build scans), which the split builds do not apply.
+    implementation 'org.gradle:test-retry-gradle-plugin:1.6.0'
+}
